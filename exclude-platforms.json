@@ -1,0 +1,40 @@
+{
+  "exclude_os": [
+    {
+      "OS": "kali"
+    },
+    {
+      "OS": "ubi"
+    },
+    {
+      "OS": "alpine",
+      "arch": [
+        "linux/arm64"
+      ]
+    },
+    {
+      "OS": "debian",
+      "arch": [
+        "linux/arm64"
+      ]
+    },
+    {
+      "OS": "fedora",
+      "arch": [
+        "linux/arm64"
+      ]
+    },
+    {
+      "OS": "rockylinux",
+      "arch": [
+        "linux/arm64"
+      ]
+    },
+    {
+      "OS": "ubuntu",
+      "arch": [
+        "linux/arm64"
+      ]
+    }
+  ]
+}

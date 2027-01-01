@@ -1,6 +1,6 @@
 ---
 # defaults file for trident
-trident_ver: 25.10.0
+trident_ver: 26.10.2
 trident_mirror: https://github.com/NetApp/trident/releases/download
 trident_parent_install_dir: /usr/local
 
@@ -41,3 +41,19 @@ trident_checksums:
   '25.06.3': sha256:46b0a381a176420057ccb29d933d4452e0ace95e015380c93a3ca9133624f341
   # https://github.com/NetApp/trident/releases/download/v25.10.0/trident-installer-25.10.0.tar.gz
   '25.10.0': sha256:0fe88a085ca81b9fb421853dad00287f6af803cfc678120ecca1dae7f5997a6a
+  # https://github.com/NetApp/trident/releases/download/v26.02.0/trident-installer-26.02.0.tar.gz
+  '26.02.0': sha256:660382edf0d1ee7047e2a38f8e17e8094ef9fdd60c6c494a91a746da1d488649
+  # https://github.com/NetApp/trident/releases/download/v26.02.1/trident-installer-26.02.1.tar.gz
+  '26.02.1': sha256:6dfc08a6d92496eb09fb132eafd14abef9b9f9980500fbf50f8338f5cd11ada3
+  # https://github.com/NetApp/trident/releases/download/v26.06.0/trident-installer-26.06.0.tar.gz
+  '26.06.0': sha256:50e4eab91cf349a582e9f27034bae68bdf48bf5cdc1aa512b2dc85be85faae01
+  # https://github.com/NetApp/trident/releases/download/v26.06.1/trident-installer-26.06.1.tar.gz
+  '26.06.1': sha256:606752c85238cb0d54121ecaf811bca0d5adea80247f9b55d2a12238d8e8bf04
+  # https://github.com/NetApp/trident/releases/download/v26.06.2/trident-installer-26.06.2.tar.gz
+  '26.06.2': sha256:338a2a7194452a769bfa1871f8a11b06a0f8ed76da7b642a2f53fc9bc12a7ec3
+  # https://github.com/NetApp/trident/releases/download/v26.10.0/trident-installer-26.10.0.tar.gz
+  '26.10.0': sha256:dd2195e5e6571c283111d7361d859fc1a9cb64ab72804c62168887f6b7970808
+  # https://github.com/NetApp/trident/releases/download/v26.10.1/trident-installer-26.10.1.tar.gz
+  '26.10.1': sha256:fafb41ec08b7cd0d57f76bb1204cf79424e6b2c1762403796b0f5358ad63ad52
+  # https://github.com/NetApp/trident/releases/download/v26.10.2/trident-installer-26.10.2.tar.gz
+  '26.10.2': sha256:185aa28ad3bb84947ce08e190dc2149870a9fe61ca81a358ca15281aebbd5966
